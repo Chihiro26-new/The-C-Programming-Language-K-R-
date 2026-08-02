@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/Mytest.dir/src/ControlFlow.c.o CMakeFiles/Mytest.dir/src/datatype.c.o CMakeFiles/Mytest.dir/src/first.c.o CMakeFiles/Mytest.dir/src/function.c.o CMakeFiles/Mytest.dir/src/io.c.o CMakeFiles/Mytest.dir/src/main.cpp.o CMakeFiles/Mytest.dir/src/pointer.c.o CMakeFiles/Mytest.dir/src/struct.c.o CMakeFiles/Mytest.dir/src/unix.c.o -o Mytest 

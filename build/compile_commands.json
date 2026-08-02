@@ -1,0 +1,56 @@
+[
+{
+  "directory": "/home/chihiro/Projects/build",
+  "command": "/usr/bin/cc  -I/home/chihiro/Projects/include -std=gnu11 -o CMakeFiles/Mytest.dir/src/ControlFlow.c.o -c /home/chihiro/Projects/src/ControlFlow.c",
+  "file": "/home/chihiro/Projects/src/ControlFlow.c",
+  "output": "CMakeFiles/Mytest.dir/src/ControlFlow.c.o"
+},
+{
+  "directory": "/home/chihiro/Projects/build",
+  "command": "/usr/bin/cc  -I/home/chihiro/Projects/include -std=gnu11 -o CMakeFiles/Mytest.dir/src/datatype.c.o -c /home/chihiro/Projects/src/datatype.c",
+  "file": "/home/chihiro/Projects/src/datatype.c",
+  "output": "CMakeFiles/Mytest.dir/src/datatype.c.o"
+},
+{
+  "directory": "/home/chihiro/Projects/build",
+  "command": "/usr/bin/cc  -I/home/chihiro/Projects/include -std=gnu11 -o CMakeFiles/Mytest.dir/src/first.c.o -c /home/chihiro/Projects/src/first.c",
+  "file": "/home/chihiro/Projects/src/first.c",
+  "output": "CMakeFiles/Mytest.dir/src/first.c.o"
+},
+{
+  "directory": "/home/chihiro/Projects/build",
+  "command": "/usr/bin/cc  -I/home/chihiro/Projects/include -std=gnu11 -o CMakeFiles/Mytest.dir/src/function.c.o -c /home/chihiro/Projects/src/function.c",
+  "file": "/home/chihiro/Projects/src/function.c",
+  "output": "CMakeFiles/Mytest.dir/src/function.c.o"
+},
+{
+  "directory": "/home/chihiro/Projects/build",
+  "command": "/usr/bin/cc  -I/home/chihiro/Projects/include -std=gnu11 -o CMakeFiles/Mytest.dir/src/io.c.o -c /home/chihiro/Projects/src/io.c",
+  "file": "/home/chihiro/Projects/src/io.c",
+  "output": "CMakeFiles/Mytest.dir/src/io.c.o"
+},
+{
+  "directory": "/home/chihiro/Projects/build",
+  "command": "/usr/bin/c++  -I/home/chihiro/Projects/include -std=gnu++17 -o CMakeFiles/Mytest.dir/src/main.cpp.o -c /home/chihiro/Projects/src/main.cpp",
+  "file": "/home/chihiro/Projects/src/main.cpp",
+  "output": "CMakeFiles/Mytest.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/chihiro/Projects/build",
+  "command": "/usr/bin/cc  -I/home/chihiro/Projects/include -std=gnu11 -o CMakeFiles/Mytest.dir/src/pointer.c.o -c /home/chihiro/Projects/src/pointer.c",
+  "file": "/home/chihiro/Projects/src/pointer.c",
+  "output": "CMakeFiles/Mytest.dir/src/pointer.c.o"
+},
+{
+  "directory": "/home/chihiro/Projects/build",
+  "command": "/usr/bin/cc  -I/home/chihiro/Projects/include -std=gnu11 -o CMakeFiles/Mytest.dir/src/struct.c.o -c /home/chihiro/Projects/src/struct.c",
+  "file": "/home/chihiro/Projects/src/struct.c",
+  "output": "CMakeFiles/Mytest.dir/src/struct.c.o"
+},
+{
+  "directory": "/home/chihiro/Projects/build",
+  "command": "/usr/bin/cc  -I/home/chihiro/Projects/include -std=gnu11 -o CMakeFiles/Mytest.dir/src/unix.c.o -c /home/chihiro/Projects/src/unix.c",
+  "file": "/home/chihiro/Projects/src/unix.c",
+  "output": "CMakeFiles/Mytest.dir/src/unix.c.o"
+}
+]
